@@ -1,0 +1,1 @@
+This C program calculates boiler efficiency using the direct method. It takes inputs such as steam generated, enthalpy of steam and water, fuel consumption, and gross calorific value. The program applies the efficiency formula and displays the result as a percentage.
