@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int main() {
+    float Q, H, h, q, GCV;
+    float efficiency;
+
+    // Input values
+    printf("Enter Quantity of Steam Generated (kg/hr): ");
+    scanf("%f", &Q);
+
+    printf("Enter Enthalpy of Steam (kcal/kg): ");
+    scanf("%f", &H);
+
+    printf("Enter Enthalpy of Water (kcal/kg): ");
+    scanf("%f", &h);
+
+    printf("Enter Fuel Consumption (kg/hr): ");
+    scanf("%f", &q);
+
+    printf("Enter Gross Calorific Value (kcal/kg): ");
+    scanf("%f", &GCV);
+
+    // Calculation
+    efficiency = (Q * (H - h)) / (q * GCV) * 100;
+
+    // Output
+    printf("\nBoiler Efficiency = %.2f %%\n", efficiency);
+
+    return 0;
+}
